@@ -19,7 +19,6 @@ public class EnemyController : MonoBehaviour
     {
         if (player != null)
         {
-            // Calculate a step toward the player and update position
             transform.position = Vector2.MoveTowards(transform.position, player.position, pathingSpeed * Time.deltaTime);
         }  
     }
