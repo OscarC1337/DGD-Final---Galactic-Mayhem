@@ -5,7 +5,7 @@ public class MissileSpawner : MonoBehaviour
 {
     public GameObject missilePrefab;
     public Rigidbody2D rb; 
-    public Transform spawnPoint;
+    public Transform MissileSpawnPoint;
     public float missileSpeed = 3;
     void Start()
     {
@@ -25,12 +25,12 @@ public class MissileSpawner : MonoBehaviour
  
     private void FireMissile()
     {
-        GameObject newMissile = Instantiate(missilePrefab, spawnPoint.position, spawnPoint.rotation);
+        GameObject newMissile = Instantiate(missilePrefab, MissileSpawnPoint.position, MissileSpawnPoint.rotation);
      
         Rigidbody2D rb = newMissile.GetComponent<Rigidbody2D>();
         if (rb != null)
         {
-            rb.linearVelocity = spawnPoint.right * missileSpeed;
+            rb.linearVelocity = MissileSpawnPoint.right * missileSpeed;
         }
 
     }
