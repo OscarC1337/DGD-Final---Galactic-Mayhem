@@ -5,10 +5,8 @@ public class EnemyController : MonoBehaviour
 {
     public GameObject Enemy;
     public Rigidbody2D rb;
-    public float Speed = 2f;
-    Vector2 vel = new Vector2(0, 0);
     public Transform player; 
-    public float pathingSpeed = 3f;
+    public float pathingSpeed = 2f;
     void Start()
     {
         

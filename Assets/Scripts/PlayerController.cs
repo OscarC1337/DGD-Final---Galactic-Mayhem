@@ -1,12 +1,11 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+
 public class PlayerController : MonoBehaviour
 {
     public float movementSpeed = 3;
     public Rigidbody2D rb;
-    public int maxHealth = 3;
-    public int currentHealth;
     void Start()
     {
         

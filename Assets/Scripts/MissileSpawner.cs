@@ -26,7 +26,10 @@ public class MissileSpawner : MonoBehaviour
     private void FireMissile()
     {
         GameObject newMissile = Instantiate(missilePrefab, MissileSpawnPoint.position, MissileSpawnPoint.rotation);
-     
+        
+        float missileDuration = 3f;
+        Destroy(missilePrefab, missileDuration);
+        
         Rigidbody2D rb = newMissile.GetComponent<Rigidbody2D>();
         if (rb != null)
         {
