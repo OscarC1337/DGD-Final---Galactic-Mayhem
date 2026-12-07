@@ -5,7 +5,9 @@ public class PlayerShooting : MonoBehaviour
 {
 
     public GameObject missilePrefab;
-    public Transform firingPoint;   
+    public Transform firingPoint; 
+    public AudioSource audioSource;
+    public AudioClip laserSound;
 
     void Update()
     {
@@ -17,9 +19,14 @@ public class PlayerShooting : MonoBehaviour
 
     void Shoot()
     {
+        
+        if (audioSource != null && laserSound != null)
+        {
+            audioSource.PlayOneShot(laserSound);
+        }
         if (missilePrefab != null && firingPoint != null)
         {
-            Instantiate(missilePrefab, firingPoint.position, firingPoint.rotation);
+           Instantiate(missilePrefab, firingPoint.position, firingPoint.rotation);
         }
     }
 }

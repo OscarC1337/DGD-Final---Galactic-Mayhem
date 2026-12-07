@@ -7,7 +7,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
 
-    public float movementSpeed = 3;
+    public float movementSpeed = 8;
     public Rigidbody2D rb;
 
     void Start()

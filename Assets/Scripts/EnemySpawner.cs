@@ -6,10 +6,10 @@ public class EnemySpawner : MonoBehaviour
     public float spawnInterval = 2f; 
 
     
-    public float minX = -9f;
-    public float maxX = 9f;
-    public float minY = -4f;
-    public float maxY = 4f;
+    public float minX = -10f;
+    public float maxX = 10f;
+    public float minY = -7f;
+    public float maxY = 7f;
 
     void Start()
     {

@@ -971,9 +971,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterSelectionScript
   characterPrefabs:
-  - {fileID: 7939103722675969288, guid: a6666a9f0003f804989605379e4230e1, type: 3}
-  - {fileID: 1949619469119217899, guid: fee9bb54ffcb13f4db665422a2e7bb8e, type: 3}
-  - {fileID: 6785696285674517640, guid: a5f6b7bbeb250f54a8ce8fe5f375ba6e, type: 3}
+  - {fileID: 6121360292456391434, guid: 2e2a7b7c9999fbc4a8d4ad838a9207f6, type: 3}
+  - {fileID: 4245464296906669038, guid: 6aa91db93bcb3864b81abf3e2c01d386, type: 3}
+  - {fileID: 6925762781026179749, guid: 509d29cdda7ccd94884bd429acfba636, type: 3}
   selectedCharacterIndex: 0
 --- !u!114 &944721904
 MonoBehaviour:
