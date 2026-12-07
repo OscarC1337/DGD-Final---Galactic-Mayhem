@@ -8,6 +8,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/CharacterSelectionScreen.unity
+    guid: 0dd480b73bd817d428ac3056c7d91240
+  - enabled: 1
+    path: Assets/Scenes/Gameplay.unity
+    guid: efd4f4b3d350b0647959ae1b157f916d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

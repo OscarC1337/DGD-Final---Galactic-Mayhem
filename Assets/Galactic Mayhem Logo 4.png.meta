@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 362970687e8fa8245a823422e9a580d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5075928803388482048
+    second: Galactic Mayhem Logo 4_0
+  - first:
+      213: -7176334966774186310
+    second: Galactic Mayhem Logo 4_1
+  - first:
+      213: 1437742276889821867
+    second: Galactic Mayhem Logo 4_2
+  - first:
+      213: 8594674029892475580
+    second: Galactic Mayhem Logo 4_3
+  - first:
+      213: -6933315926620771466
+    second: Galactic Mayhem Logo 4_4
+  - first:
+      213: -6876611620391320530
+    second: Galactic Mayhem Logo 4_5
+  - first:
+      213: -5892294102638565801
+    second: Galactic Mayhem Logo 4_6
+  - first:
+      213: 3182726286900495643
+    second: Galactic Mayhem Logo 4_7
+  - first:
+      213: -1154148110039503617
+    second: Galactic Mayhem Logo 4_8
+  - first:
+      213: -1528179725857635273
+    second: Galactic Mayhem Logo 4_9
+  - first:
+      213: -6178918137689955960
+    second: Galactic Mayhem Logo 4_10
+  - first:
+      213: 2986517598433934656
+    second: Galactic Mayhem Logo 4_11
+  - first:
+      213: -195704082338239583
+    second: Galactic Mayhem Logo 4_12
+  - first:
+      213: 7190082902225783298
+    second: Galactic Mayhem Logo 4_13
+  - first:
+      213: 9022707345397178916
+    second: Galactic Mayhem Logo 4_14
+  - first:
+      213: -3889997085931599756
+    second: Galactic Mayhem Logo 4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 211
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e1bd095adae89b0800000000000000
+      internalID: -5075928803388482048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 223
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abeb53c9e59886c90800000000000000
+      internalID: -7176334966774186310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_2
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 236
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2449cbbf2e3f310800000000000000
+      internalID: 1437742276889821867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_3
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 243
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba14006e7a664770800000000000000
+      internalID: 8594674029892475580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_4
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 243
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67be53626e9e7cf90800000000000000
+      internalID: -6933315926620771466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_5
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 236
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2480444a2e5190a0800000000000000
+      internalID: -6876611620391320530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_6
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 227
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756691c7bbd5a3ea0800000000000000
+      internalID: -5892294102638565801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_7
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 217
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b158004f1b05b2c20800000000000000
+      internalID: 3182726286900495643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_8
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 189
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc28eaa864abffe0800000000000000
+      internalID: -1154148110039503617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_9
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 229
+        width: 188
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7344d4fc2a0dacae0800000000000000
+      internalID: -1528179725857635273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_10
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 18
+        width: 206
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881a5cae0b2104aa0800000000000000
+      internalID: -6178918137689955960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_11
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 173
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d7b1abeed327920800000000000000
+      internalID: 2986517598433934656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_12
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 162
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aba22b8c28b84df0800000000000000
+      internalID: -195704082338239583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_13
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 143
+        width: 51
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a07cc0e4e48c360800000000000000
+      internalID: 7190082902225783298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_14
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 139
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422e4bab688173d70800000000000000
+      internalID: 9022707345397178916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Mayhem Logo 4_15
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 139
+        width: 57
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4780ebba244f30ac0800000000000000
+      internalID: -3889997085931599756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Galactic Mayhem Logo 4_0: -5075928803388482048
+      Galactic Mayhem Logo 4_1: -7176334966774186310
+      Galactic Mayhem Logo 4_10: -6178918137689955960
+      Galactic Mayhem Logo 4_11: 2986517598433934656
+      Galactic Mayhem Logo 4_12: -195704082338239583
+      Galactic Mayhem Logo 4_13: 7190082902225783298
+      Galactic Mayhem Logo 4_14: 9022707345397178916
+      Galactic Mayhem Logo 4_15: -3889997085931599756
+      Galactic Mayhem Logo 4_2: 1437742276889821867
+      Galactic Mayhem Logo 4_3: 8594674029892475580
+      Galactic Mayhem Logo 4_4: -6933315926620771466
+      Galactic Mayhem Logo 4_5: -6876611620391320530
+      Galactic Mayhem Logo 4_6: -5892294102638565801
+      Galactic Mayhem Logo 4_7: 3182726286900495643
+      Galactic Mayhem Logo 4_8: -1154148110039503617
+      Galactic Mayhem Logo 4_9: -1528179725857635273
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
