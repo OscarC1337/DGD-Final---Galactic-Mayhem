@@ -3,10 +3,8 @@ using UnityEngine.UI;
 
 public class CharacterPreview : MonoBehaviour
 {
-    [Header("UI Reference")]
+    
     public Image previewImageDisplay;
-
-    [Header("Preview Art")]
     public Sprite[] characterPreviewSprites; 
 
     private void Start()
